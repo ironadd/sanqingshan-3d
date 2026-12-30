@@ -1,8 +1,13 @@
-# 三清山 · 上饶
+# 三清山 · 上饶 ｜ Mount Sanqing
 
-[浏览器游览](https://ironadd.github.io/sanqingshan-3d/)　·　[下载 Blender 与 GLB 模型包](https://github.com/ironadd/sanqingshan-3d/releases/latest/download/sanqingshan-3d-models.zip)　·　[版本记录](https://github.com/ironadd/sanqingshan-3d/releases)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/sanqingshan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/sanqingshan-3d/releases/latest/download/sanqingshan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![从云谷西侧望巨蟒出山与南清园峰林](docs/preview.jpg)
+从云谷看巨蟒出山，穿过一线天，沿西海岸栈道绕行峰林。<br>
+[Look down the narrow staircase](https://ironadd.github.io/sanqingshan-3d/#slot) between two rock walls at Yixiantian. Switch to the western valley to see the Giant Python rising above the forest.
+
+[![从云谷西侧望巨蟒出山与南清园峰林](docs/preview.jpg)](https://ironadd.github.io/sanqingshan-3d/)
+
+[版本记录](https://github.com/ironadd/sanqingshan-3d/releases)
 
 第一眼从西侧的云谷看向巨蟒出山。切到 [东方女神](https://ironadd.github.io/sanqingshan-3d/#goddess) 看斜垂的岩冠，或从 [一线天](https://ironadd.github.io/sanqingshan-3d/#slot) 俯看夹壁间的台阶。晴昼、日出、晚霞和月夜各有不同的光向，可以调节云量和积雪。全站共 26 个机位，浏览时由程序在本地生成场景，无需加载模型包。
 
@@ -73,3 +78,21 @@ python tools/stone.py
 项目由 AI 辅助编程与建模。原创程序、自制贴图和原创几何使用 [MIT](LICENSE)。[Three.js](public/THREE-LICENSE.txt) 保留其原许可。高程数据及其衍生成果单独遵循 [Copernicus 数据许可、署名和免责说明](public/DATA.txt)，再分发场景和模型时须一并保留。
 
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/huangshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/huangshan.webp" alt="黄山 · Huangshan"><br><strong>黄山</strong><br><sub>Huangshan</sub></a><br><a href="https://github.com/ironadd/huangshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/fanjingshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/fanjingshan.webp" alt="梵净山 · Mount Fanjing"><br><strong>梵净山</strong><br><sub>Mount Fanjing</sub></a><br><a href="https://github.com/ironadd/fanjingshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/yandangshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/yandangshan.webp" alt="雁荡山 · Yandang Mountains"><br><strong>雁荡山</strong><br><sub>Yandang Mountains</sub></a><br><a href="https://github.com/ironadd/yandangshan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
